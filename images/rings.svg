@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+<filter id="w"><feTurbulence type="fractalNoise" baseFrequency=".02" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="9"/></filter>
+<filter id="t"><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="2"/><feColorMatrix values="0 0 0 0 .4 0 0 0 0 .25 0 0 0 0 .2 0 0 0 .25 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<circle cx="250" cy="250" r="20" fill="#fbf1dd"/>
+<g filter="url(#w)"><circle cx="250" cy="250" r="219" fill="none" stroke="#d5a78c" stroke-width="20" opacity=".9"/><circle cx="250" cy="250" r="198" fill="none" stroke="#9c5d6e" stroke-width="20" opacity=".9"/><circle cx="250" cy="250" r="177" fill="none" stroke="#8e8a52" stroke-width="20" opacity=".9"/><circle cx="250" cy="250" r="156" fill="none" stroke="#c99a8c" stroke-width="20" opacity=".9"/><circle cx="250" cy="250" r="135" fill="none" stroke="#b9707a" stroke-width="20" opacity=".9"/><circle cx="250" cy="250" r="114" fill="none" stroke="#efc9b7" stroke-width="20" opacity=".9"/><circle cx="250" cy="250" r="93" fill="none" stroke="#d99a86" stroke-width="20" opacity=".9"/><circle cx="250" cy="250" r="72" fill="none" stroke="#f3d9c4" stroke-width="20" opacity=".9"/><circle cx="250" cy="250" r="51" fill="none" stroke="#e9c08a" stroke-width="20" opacity=".9"/><circle cx="250" cy="250" r="30" fill="none" stroke="#f7e7c6" stroke-width="20" opacity=".9"/></g>
+<circle cx="250" cy="250" r="240" fill="#fff" filter="url(#t)"/>
+</svg>

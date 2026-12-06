@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+<filter id="v"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .25 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<g fill="#6a3a4f" stroke="#f6ead3" stroke-width="2"><g><circle cx="100.0" cy="52.0" r="44"/><circle cx="145.7" cy="85.2" r="44"/><circle cx="128.2" cy="138.8" r="44"/><circle cx="71.8" cy="138.8" r="44"/><circle cx="54.3" cy="85.2" r="44"/></g><circle cx="100" cy="100" r="50" stroke="none"/></g>
+<g filter="url(#v)"><circle cx="100.0" cy="52.0" r="44"/><circle cx="145.7" cy="85.2" r="44"/><circle cx="128.2" cy="138.8" r="44"/><circle cx="71.8" cy="138.8" r="44"/><circle cx="54.3" cy="85.2" r="44"/><circle cx="100" cy="100" r="50"/></g>
+<polygon points="100.0,87.0 102.7,93.5 109.2,90.8 106.5,97.3 113.0,100.0 106.5,102.7 109.2,109.2 102.7,106.5 100.0,113.0 97.3,106.5 90.8,109.2 93.5,102.7 87.0,100.0 93.5,97.3 90.8,90.8 97.3,93.5" fill="#d8c160" stroke="#6d6a8a" stroke-width="1.2"/>
+</svg>
