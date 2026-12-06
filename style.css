@@ -591,6 +591,38 @@ h1, h2, h3 { font-weight: 400; margin: 0; }
 .lined__body { padding-left: 34px; }
 @media (max-width: 780px) { .lined__body { padding-left: 30px; } }
 
+/* ---------- interlude: work → personal divider ---------- */
+
+.interlude {
+  position: relative;
+  margin-top: 96px;
+  display: grid;
+  place-items: center;
+}
+.interlude .star-band {
+  width: calc(100% + 40px);
+  margin: 0 -20px;
+  transform: rotate(1deg);
+}
+.interlude__tag {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-2deg);
+  max-width: min(440px, 86%);
+  padding: 22px 30px 18px;
+  text-align: center;
+}
+.interlude__tag .label { margin-bottom: 8px; }
+.interlude__tag .hand { margin: 0; font-size: 1.6em; }
+
+.interlude + .reading-spread { margin-top: 64px; }
+
+@media (max-width: 780px) {
+  .interlude__tag { padding: 18px 20px 14px; }
+  .interlude__tag .hand { font-size: 1.35em; }
+}
+
 /* ---------- what I'm reading: library checkout card ---------- */
 
 .paper--manila { --paper: #ead2a0; }
