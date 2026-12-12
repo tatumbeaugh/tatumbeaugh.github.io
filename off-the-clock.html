@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Off the Clock &middot; Tatum Beaugh</title>
+  <meta name="description" content="Off the clock with Tatum Beaugh — personal metrics, what I'm reading, and volunteering.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link href="style.css?v=10" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="topnav" aria-label="Main">
+    <div class="wrap">
+      <a class="topnav__brand" href="index.html">Tatum Beaugh</a>
+      <div class="topnav__links">
+        <a href="index.html#about">About</a>
+        <a href="index.html#work">Experience</a>
+        <a href="research.html">Research</a>
+        <a href="off-the-clock.html" aria-current="page">Off the Clock</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-head">
+    <div class="wrap">
+      <h1>Off the <em>Clock</em></h1>
+      <p class="page-head__sub">Enough about work. Here's a little more about me</p>
+    </div>
+  </header>
+
+  <div class="zebra" aria-hidden="true"></div>
+
+  <main>
+
+    <!-- DASHBOARD: numbers live in js/metrics-data.js -->
+    <section id="metrics" class="block">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow">01 &mdash; By the numbers</p>
+          <h2>Personal <em>Metrics</em></h2>
+        </header>
+
+        <div class="card has-clip dash">
+          <div class="dash__head">
+            <div>
+              <p class="eyebrow">Monthly snapshot</p>
+              <h3 class="dash__title" data-dash-month></h3>
+            </div>
+            <div class="dash__meta">
+              <span class="dash__sample" data-dash-sample hidden>Sample data</span>
+              <span data-dash-updated></span>
+            </div>
+          </div>
+
+          <ul class="tiles" data-tiles></ul>
+
+          <div class="dash__charts">
+            <figure class="chart">
+              <figcaption><span class="chart__title">Miles run per month</span><span class="chart__sub">Last 6 months</span></figcaption>
+              <div class="chart__plot" data-chart="miles" data-label="Column chart of miles run per month"></div>
+              <details class="chart__data"><summary>View as a table</summary><div data-table="miles"></div></details>
+            </figure>
+            <figure class="chart">
+              <figcaption><span class="chart__title">Cups of coffee per week</span><span class="chart__sub">Last 8 weeks</span></figcaption>
+              <div class="chart__plot" data-chart="coffee" data-label="Line chart of cups of coffee per week"></div>
+              <details class="chart__data"><summary>View as a table</summary><div data-table="coffee"></div></details>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Shown only when powerBiEmbedUrl is set in js/metrics-data.js -->
+        <div class="card has-clip powerbi" data-powerbi hidden>
+          <p class="eyebrow">Live report</p>
+          <h3 class="dash__title">Built in Power BI</h3>
+          <div class="powerbi__frame"><iframe title="Personal metrics Power BI report" loading="lazy" allowfullscreen></iframe></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- READING: library card + recommendation slip -->
+    <section id="reading" class="block" aria-labelledby="reading-title">
+      <div class="wrap reading">
+        <div class="card library has-clip">
+          <header class="library__head">
+            <p class="eyebrow">02 &mdash; Personal library</p>
+            <h2 id="reading-title">What I'm <em>Reading</em></h2>
+          </header>
+          <table>
+            <thead>
+              <tr><th scope="col">Title</th><th scope="col">Author</th><th scope="col"><span class="visually-hidden">Status</span></th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="library__title">The Poisonwood Bible</td>
+                <td class="library__author">Barbara Kingsolver</td>
+                <td><span class="status status--current">Reading now</span></td>
+              </tr>
+              <tr>
+                <td class="library__title">Lessons in Chemistry</td>
+                <td class="library__author">Bonnie Garmus</td>
+                <td><span class="status">Finished</span></td>
+              </tr>
+              <tr>
+                <td class="library__title">Sunrise on the Reaping</td>
+                <td class="library__author">Suzanne Collins</td>
+                <td><span class="status">Finished</span></td>
+              </tr>
+              <tr>
+                <td class="library__title">The Stranger</td>
+                <td class="library__author">Albert Camus</td>
+                <td><span class="status">Finished</span></td>
+              </tr>
+              <tr>
+                <td class="library__title">Small Things Like These</td>
+                <td class="library__author">Claire Keegan</td>
+                <td><span class="status">Finished</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- RECOMMENDATION SLIP: answers are sent to Tatum's "Book Recommendation" Google Form -->
+        <aside class="card rec-slip has-clip" aria-labelledby="rec-title">
+          <div>
+            <p class="eyebrow">Book request</p>
+            <h2 id="rec-title">Recommend me a book</h2>
+            <p class="rec-slip__intro">What should I read next?</p>
+            <form class="rec-slip__form" data-rec-form novalidate>
+              <label>Title <input name="title" type="text" required autocomplete="off"></label>
+              <label>Author <input name="author" type="text" autocomplete="off"></label>
+              <label>Your name <input name="name" type="text" autocomplete="name"></label>
+              <label>Why I'd like it <textarea name="why" rows="2"></textarea></label>
+              <button type="submit" class="btn btn--ink">Send recommendation</button>
+              <p class="rec-slip__status" data-rec-status role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- VOLUNTEERING -->
+    <section id="volunteering" class="block">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow">03 &mdash; Giving back</p>
+          <h2>Volunteering</h2>
+        </header>
+        <div class="card has-clip">
+          <article class="entry">
+            <div class="entry__meta"><strong>Ongoing</strong></div>
+            <div>
+              <h3>Meal Delivery Volunteer</h3>
+              <p class="entry__org">Meals for the Elderly &middot; Local chapter</p>
+              <p>Deliver meals to homebound elderly neighbors in our community, making sure they have a warm meal and a friendly face at the door.</p>
+            </div>
+          </article>
+          <article class="entry">
+            <div class="entry__meta"><strong>2023 &ndash; 2026</strong></div>
+            <div>
+              <h3>STEM Outreach Volunteer</h3>
+              <p class="entry__org">STEAM Night &amp; other outreach programs</p>
+              <p>Volunteered at STEM outreach events like STEAM Night during college, helping kids explore science, technology, engineering, art, and math through hands-on activities.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <span>tatumbeaugh.com</span>
+      <span class="site-foot__mark" aria-hidden="true">&#10043;</span>
+      <span>&copy; 2026 Tatum Beaugh</span>
+    </div>
+  </footer>
+
+  <script src="js/metrics-data.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script>
+    // Recommendation slip -> Google Form "Book Recommendation".
+    // To use a different form, change FORM_ID and the entry numbers below
+    // (find them via the form's "Get pre-filled link").
+    (function () {
+      var FORM_ID = '1FAIpQLSd9ZfcZA4PlSPMRpq9T0pbOCtwwS0PJhHTQEHZyrOPzQtJVew';
+      var FIELDS = {            // slip field name -> Google Form entry id
+        title:  'entry.1244951598',
+        author: 'entry.790789204',
+        why:    'entry.902633632',
+        name:   'entry.40423310'
+      };
+
+      var form = document.querySelector('[data-rec-form]');
+      if (!form) return;
+      var status = form.querySelector('[data-rec-status]');
+      var button = form.querySelector('button[type="submit"]');
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var f = form.elements;
+        if (!f.title.value.trim()) {
+          status.textContent = 'Add a title first!';
+          f.title.focus();
+          return;
+        }
+
+        var data = new URLSearchParams();
+        Object.keys(FIELDS).forEach(function (key) {
+          data.append(FIELDS[key], f[key].value.trim());
+        });
+
+        button.disabled = true;
+        status.textContent = 'Sending…';
+
+        // Google Forms doesn't allow reading the response from another site,
+        // so "no-cors" is used; a network failure still lands in catch().
+        fetch('https://docs.google.com/forms/d/e/' + FORM_ID + '/formResponse', {
+          method: 'POST',
+          mode: 'no-cors',
+          body: data
+        }).then(function () {
+          form.reset();
+          status.textContent = 'Thank you! I can’t wait to read it.';
+        }).catch(function () {
+          status.textContent = 'Hmm, that didn’t send. Please try again in a moment.';
+        }).then(function () {
+          button.disabled = false;
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

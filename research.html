@@ -7,30 +7,67 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Macondo+Swash+Caps&family=Special+Elite&display=swap" rel="stylesheet">
-  <link href="style.css?v=2" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link href="style.css?v=10" rel="stylesheet">
 </head>
 
 <body>
 
-  <nav class="tabs" aria-label="Main">
-    <a href="index.html">Home</a>
-    <a href="research.html" aria-current="page">Research</a>
+  <nav class="topnav" aria-label="Main">
+    <div class="wrap">
+      <a class="topnav__brand" href="index.html">Tatum Beaugh</a>
+      <div class="topnav__links">
+        <a href="index.html#about">About</a>
+        <a href="index.html#work">Experience</a>
+        <a href="research.html" aria-current="page">Research</a>
+        <a href="off-the-clock.html">Off the Clock</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </div>
   </nav>
 
   <header class="page-head">
-    <div class="page-head__card paper torn">
-      <span class="tape tape--gold tape--tl"></span>
-      <span class="tape tape--tr"></span>
-      <span class="label label--rust">Field notes</span>
-      <h1>Research Experience</h1>
+    <div class="wrap">
+      <p class="eyebrow">Field notes <span>|</span> 2024 &ndash; 2026</p>
+      <h1>Research <em>Experience</em></h1>
     </div>
   </header>
 
-  <main class="journal">
+  <div class="zebra" aria-hidden="true"></div>
 
-    <div class="star-band" role="presentation"></div>
-    <p class="sticker-hint hand">psst &mdash; the stickers move! drag them around &#10022;</p>
+  <main class="wrap">
+
+    <!-- RESEARCH PROJECT 2 -->
+    <section class="project" data-project="2">
+      <div class="project__tabs" role="tablist">
+        <button role="tab" aria-selected="true" aria-controls="p2-overview" id="p2-overview-tab">Overview</button>
+        <button role="tab" aria-selected="false" aria-controls="p2-poster" id="p2-poster-tab">Poster</button>
+      </div>
+      <div class="project__body card has-clip">
+        <div class="project__head">
+          <h2>Bridging the Black Box: Explainable Anomaly Detection for Critical Infrastructure</h2>
+          <div class="entry__meta"><strong>Sep 2025 &ndash; Feb 2026</strong>Angelo State University, AI-COE</div>
+        </div>
+
+        <div class="project__panel" id="p2-overview" role="tabpanel" aria-labelledby="p2-overview-tab">
+          <p class="lede">Cyberattacks have become more frequent and complex, increasing the chance of malicious actors targeting infrastructure. Deep learning models have shown promise in being effective at detecting anomalies, but are generally uninterpretable. Our CIS framework seeks to incorporate Explainable AI (XAI) and knowledge graphs to make a more interpretable model that enhances the provided context of each detected anomaly, while balancing the predictive accuracy of deep learning models.</p>
+          <p>I began this project with data exploration and preprocessing. Since I had no prior experience with network or cybersecurity data, I did lots of research to understand how the data was structured and behaved. During cleaning, I identified and fixed discrepancies in the data. I then developed multiple XGBoost models to benchmark against our graph neural network (GNN), including both regression and classification approaches. One model used only attack data, while another used a balanced attack vs. non-attack dataset that I synthesized. I tuned these models to achieve strong performance. I also built a framework for model explainability using SHAP. I applied SHAP to interpret model predictions and understand feature importance. This became my favorite part of the project, as it deepened my understanding of how models arrive at their predictions and how explainability is quantified! This project introduced me to cybersecurity and model interpretability while strengthening my ability to collaborate in a small team.</p>
+          <dl class="facts">
+            <div><dt>Skills used</dt><dd>Data Cleaning, Data Analysis, Knowledge graphs, Cybersecurity fundamentals, Explainable AI (XAI)</dd></div>
+            <div><dt>Tools used</dt><dd>Python, Neo4j, XGBoost, SHAP, Sklearn, Pandas, Numpy, Git, GitHub</dd></div>
+            <div><dt>Collaborators</dt><dd>Angelo State University, AI-COE</dd></div>
+          </dl>
+          <p class="project__cta"><a class="btn btn--ink" href="https://ieeexplore.ieee.org/abstract/document/11395750" target="_blank" rel="noopener">Read the paper &rarr;</a></p>
+        </div>
+
+        <div class="project__panel" id="p2-poster" role="tabpanel" aria-labelledby="p2-poster-tab" hidden>
+          <div class="poster-frame">
+            <iframe src="CIS Framework Poster.pdf#page=1&amp;view=FitH" title="CIS Framework Poster" loading="lazy"></iframe>
+          </div>
+          <p style="text-align: center;"><a class="btn btn--ink" href="https://ieeexplore.ieee.org/abstract/document/11395750" target="_blank" rel="noopener">Read the paper &rarr;</a></p>
+        </div>
+      </div>
+    </section>
 
     <!-- RESEARCH PROJECT 1 -->
     <section class="project" data-project="1">
@@ -38,17 +75,16 @@
         <button role="tab" aria-selected="true" aria-controls="p1-overview" id="p1-overview-tab">Overview</button>
         <button role="tab" aria-selected="false" aria-controls="p1-poster" id="p1-poster-tab">Poster</button>
       </div>
-      <div class="project__body section paper torn">
-        <span class="tape tape--sage tape--tr"></span>
+      <div class="project__body card has-clip">
         <div class="project__head">
           <h2>Exploring FIA Data: Modeling Library</h2>
-          <div class="stub"><strong>Aug 2025 &ndash; May 2026</strong>Purdue University Data Mine Program</div>
+          <div class="entry__meta"><strong>Aug 2025 &ndash; May 2026</strong>Purdue University Data Mine Program</div>
         </div>
 
         <div class="project__panel" id="p1-overview" role="tabpanel" aria-labelledby="p1-overview-tab">
           <p class="lede">Collaborated with the USDA Forest Service on utilizing geospatial data from Google Earth Engine combined with FIA data to predict ecological factors in under-reported regions.</p>
           <p>This was a machine learning project focused on using the U.S. Forest Service Forest Inventory and Analysis (FIA) database to improve the ability to estimate forest characteristics at the local level. The project was divided into two teams: one focused on predicting forest mortality, while my team developed a machine learning modeling library that could estimate FIA variables across the Continental United States. We developed an interactive Streamlit and Leaflet application that combines FIA data with satellite data from Google Earth Engine, allowing users to select a local area, configure a modeling process, and generate predictions for forest characteristics such as biomass and growth.</p>
-          <p>As a member of the modeling library team, my primary contribution was cleaning, organizing, and analyzing the FIA database. I worked with the tree- and plot-level data to identify relevant variables, address inconsistencies, and prepare the data for use in machine learning models. I also analyzed the dataset to better understand forest and non-forest classifications and helped ensure that the data used by our models was accurate and reliable. This work provided the foundation for the modeling and helped our team develop a tool capable of generating localized forest estimates from large-scale environmental data.</p>
+          <p>As a member of the modeling library team, my primary contribution was cleaning, organizing, and analyzing the FIA database. I worked with the tree and plot-level data to identify relevant variables, address inconsistencies, and prepare the data for use in machine learning models. I also analyzed the dataset to better understand forest and non-forest classifications and helped ensure that the data used by our models was accurate and reliable. This work provided the foundation for the modeling and helped our team develop a tool capable of generating localized forest estimates from large-scale environmental data.</p>
           <dl class="facts">
             <div><dt>Skills used</dt><dd>Geospatial data analysis, Google Earth Engine API, ML in ecology, Data visualization</dd></div>
             <div><dt>Tools used</dt><dd>Streamlit, Leaflet, Google Earth Engine, Python, Git, GitHub</dd></div>
@@ -58,43 +94,8 @@
 
         <div class="project__panel" id="p1-poster" role="tabpanel" aria-labelledby="p1-poster-tab" hidden>
           <div class="poster-frame">
-            <span class="tape tape--tc"></span>
             <iframe src="Data Mine USDA Poster.pdf#page=1&amp;view=FitH" title="Geospatial Modeling Poster" loading="lazy"></iframe>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- RESEARCH PROJECT 2 -->
-    <section class="project" data-project="2">
-      <div class="project__tabs" role="tablist">
-        <button role="tab" aria-selected="true" aria-controls="p2-overview" id="p2-overview-tab">Overview</button>
-        <button role="tab" aria-selected="false" aria-controls="p2-poster" id="p2-poster-tab">Poster</button>
-      </div>
-      <div class="project__body section paper paper--peach torn">
-        <span class="tape tape--plum tape--tr"></span>
-        <div class="project__head">
-          <h2>Bridging the Black Box: Explainable Anomaly Detection for Critical Infrastructure</h2>
-          <div class="stub"><strong>Sep 2025 &ndash; Feb 2026</strong>Angelo State University, AI-COE</div>
-        </div>
-
-        <div class="project__panel" id="p2-overview" role="tabpanel" aria-labelledby="p2-overview-tab">
-          <p class="lede">Cyberattacks have become more frequent and complex, increasing the chance of malicious actors targeting infrastructure. Deep learning models have shown promise in being effective at detecting anomalies, but are generally uninterpretable. Our CIS framework seeks to incorporate Explainable AI (XAI) and knowledge graphs to make a more interpretable model that enhances the provided context of each detected anomaly, while balancing the predictive accuracy of deep learning models with the added XAI.</p>
-          <p>I began this project with data exploration and preprocessing. Since I had no prior experience with network or cybersecurity data, I conducted research to understand how the data was structured and behaved. During cleaning, I identified and fixed issues such as a misspelled feature and duplicate rows. I then developed multiple XGBoost models to benchmark against our graph neural network (GNN), including both regression and classification approaches. One model used only attack data, while another used a balanced attack vs. non-attack dataset that I synthesized. I tuned these models to achieve strong performance. I also built a framework for model explainability using SHAP. After learning how SHAP values work, I applied them to interpret model predictions and understand feature importance. This became my favorite part of the project, as it deepened my understanding of how models arrive at their predictions and how explainability is quantified! This project introduced me to cybersecurity and model interpretability while strengthening my ability to collaborate in a small team.</p>
-          <dl class="facts">
-            <div><dt>Skills used</dt><dd>Data Cleaning, Data Analysis, Knowledge graphs, Cybersecurity fundamentals, Explainable AI (XAI)</dd></div>
-            <div><dt>Tools used</dt><dd>Python, Neo4j, XGBoost, SHAP, Sklearn, Pandas, Numpy, Git, GitHub</dd></div>
-            <div><dt>Collaborators</dt><dd>Angelo State University, AI-COE</dd></div>
-          </dl>
-          <p style="margin-top: 26px;"><a class="paper-link" href="https://ieeexplore.ieee.org/abstract/document/11395750" target="_blank" rel="noopener">&#10022; Read the paper</a></p>
-        </div>
-
-        <div class="project__panel" id="p2-poster" role="tabpanel" aria-labelledby="p2-poster-tab" hidden>
-          <div class="poster-frame">
-            <span class="tape tape--gold tape--tc"></span>
-            <iframe src="CIS Framework Poster.pdf#page=1&amp;view=FitH" title="CIS Framework Poster" loading="lazy"></iframe>
-          </div>
-          <p style="text-align: center;"><a class="paper-link" href="https://ieeexplore.ieee.org/abstract/document/11395750" target="_blank" rel="noopener">&#10022; Read the paper</a></p>
         </div>
       </div>
     </section>
@@ -105,11 +106,10 @@
         <button role="tab" aria-selected="true" aria-controls="p3-overview" id="p3-overview-tab">Overview</button>
         <button role="tab" aria-selected="false" aria-controls="p3-poster" id="p3-poster-tab">Poster</button>
       </div>
-      <div class="project__body section paper paper--rose torn">
-        <span class="tape tape--sage tape--tl"></span>
+      <div class="project__body card has-clip">
         <div class="project__head">
           <h2>Rhetorical Polarization on C-SPAN</h2>
-          <div class="stub"><strong>Aug 2024 &ndash; Apr 2025</strong>Purdue University Data Mine Program</div>
+          <div class="entry__meta"><strong>Aug 2024 &ndash; Apr 2025</strong>Purdue University Data Mine Program</div>
         </div>
 
         <div class="project__panel" id="p3-overview" role="tabpanel" aria-labelledby="p3-overview-tab">
@@ -124,16 +124,21 @@
 
         <div class="project__panel" id="p3-poster" role="tabpanel" aria-labelledby="p3-poster-tab" hidden>
           <div class="poster-frame">
-            <span class="tape tape--plum tape--tc"></span>
             <iframe src="https://datamine.purdue.edu/posters/TDM_Symposium2025_CSPAN_CongressoinalRhetoric.pdf#page=1&amp;view=FitH" title="C-SPAN Poster" loading="lazy"></iframe>
           </div>
         </div>
       </div>
     </section>
 
-    <p class="site-foot">&#10022; Tatum Beaugh &middot; 2026 &#10022;</p>
-    <button type="button" class="sticker-reset" data-stickers-reset hidden>&#8634; Put the stickers back</button>
   </main>
+
+  <footer class="site-foot" style="margin-top:96px">
+    <div class="wrap">
+      <span>tatumbeaugh.com</span>
+      <span class="site-foot__mark" aria-hidden="true">&#10043;</span>
+      <span>&copy; 2026 Tatum Beaugh</span>
+    </div>
+  </footer>
 
 <script>
   // Overview / Poster tabs for each project
@@ -151,18 +156,5 @@
   });
 </script>
 
-
-  <!-- STICKERS: drag them anywhere (positions saved per visitor) -->
-  <div class="sticker-layer" data-page="research" aria-hidden="true">
-    <img class="sticker" src="images/stickers/pie-chart.svg" alt="" draggable="false" data-dx="470" data-y="0.02" data-w="90" data-r="10">
-    <img class="sticker" src="images/stickers/gold-star.svg" alt="" draggable="false" data-dx="-470" data-y="0.02" data-w="64" data-r="0">
-    <img class="sticker" src="images/stickers/chart.svg" alt="" draggable="false" data-dx="-520" data-y="0.2" data-w="92" data-r="-6">
-    <img class="sticker" src="images/stickers/mushroom.svg" alt="" draggable="false" data-dx="515" data-y="0.33" data-w="80" data-r="8">
-    <img class="sticker" src="images/stickers/butterfly.svg" alt="" draggable="false" data-dx="-505" data-y="0.52" data-w="92" data-r="10">
-    <img class="sticker" src="images/stickers/sprig.svg" alt="" draggable="false" data-dx="510" data-y="0.66" data-w="78" data-r="-14">
-    <img class="sticker" src="images/stickers/flower-olive.svg" alt="" draggable="false" data-dx="-500" data-y="0.82" data-w="90" data-r="-8">
-    <img class="sticker" src="images/stickers/heart.svg" alt="" draggable="false" data-dx="500" data-y="0.9" data-w="64" data-r="12">
-  </div>
-  <script src="js/stickers.js"></script>
 </body>
 </html>
