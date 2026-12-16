@@ -1,6 +1,6 @@
 /* ==========================================================
    Tatum Beaugh — chic editorial theme
-   Taupe + black polka dots, mauve plaster, cream lace,
+   Taupe + black polka dots, crumpled pink paper, cream lace,
    gold binder clips, zebra print, pink glitter stars.
    ========================================================== */
 
@@ -285,7 +285,7 @@ a:hover, a:focus-visible { color: var(--gold-light); }
   margin-top: 112px;
   padding: 100px 0;
 }
-.block--plaster { background: var(--mauve) url(images/plaster.svg) center / 600px 600px; }
+.block--plaster { background: #e58fa6 url(images/pink-paper.jpg?v=2) center top / 800px auto; }
 .block--ink { background: var(--ink); }
 .block--plaster + .block, .block--ink + .block { padding-top: 112px; }
 
@@ -375,15 +375,15 @@ a:hover, a:focus-visible { color: var(--gold-light); }
   padding: 4px 12px;
 }
 
-/* research on mauve plaster */
-.block--plaster .eyebrow { color: var(--pink-soft); }
-.block--plaster .sec-head h2 em { color: var(--ink); }
-.block--plaster .entry { border-color: rgba(243, 234, 216, .3); }
-.block--plaster .entry h3 { color: var(--cream); }
-.block--plaster .entry__meta { color: rgba(243, 234, 216, .78); }
+/* research on crumpled pink paper */
+.block--plaster .eyebrow { color: var(--ink); }
+.block--plaster .sec-head h2 { color: var(--ink); }
+.block--plaster .sec-head h2 em { color: #7a2440; }
+.block--plaster .entry { border-color: rgba(29, 25, 24, .28); }
+.block--plaster .entry h3 { color: var(--ink); }
+.block--plaster .entry__meta { color: #3a2a2b; }
 .block--plaster .entry__meta strong { color: var(--ink); }
-.block--plaster .entry__org { color: var(--gold-light); }
-.block--plaster .entry p:not(.entry__org) { color: rgba(248, 241, 228, .9); }
+.block--plaster .entry p:not(.entry__org) { color: var(--ink); }
 .block--plaster .btn { margin-top: 48px; }
 
 /* skills: three colour-block panels */
@@ -396,7 +396,7 @@ a:hover, a:focus-visible { color: var(--gold-light); }
 }
 .swatch { padding: 46px 38px 50px; min-height: 350px; }
 .swatch--ink   { background: var(--ink); color: var(--cream); }
-.swatch--mauve { background: var(--mauve) url(images/plaster.svg) center / 600px 600px; color: var(--cream); }
+.swatch--mauve { background: #e58fa6 url(images/pink-paper.jpg?v=2) center / 800px auto; color: var(--ink); }
 .swatch--pink  { background: var(--pink); color: var(--ink); }
 .swatch h3 {
   font-family: var(--font-display);
@@ -413,7 +413,7 @@ a:hover, a:focus-visible { color: var(--gold-light); }
   padding: 9px 0;
   border-bottom: 1px solid rgba(243, 234, 216, .28);
 }
-.swatch--pink li { border-bottom-color: rgba(29, 25, 24, .2); }
+.swatch--mauve li, .swatch--pink li { border-bottom-color: rgba(29, 25, 24, .2); }
 
 /* ---------- interlude: lace card clipped to a polka-dot wall ---------- */
 
